@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safe Haven SA — Donate</title>
+  <link rel="icon" type="image/png" href="imges/WhatsApp Image 2025-11-14 at 15.08.50_f5e673c0.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+
+  <!-- Hamburger Button -->
+    <button class="hamburger" id="hambtn" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+      <span class="bars"></span>
+    </button>
+  </div>
+
+</head>
+
+<body style="background:url('imges/background image.png') no-repeat center center fixed; background-size: cover;">
+  
+<!-- HEADER -->
+  <header class="site-header" role="banner">
+  <div class="nav-inner" role="navigation" aria-label="Main">
+    <a href="index.html" class="brand">
+      <span class="logo">SH</span>
+      <span class="site-name">Safe Haven SA</span>
+    </a>
+
+<!-- Desktop Navigation -->
+    <div class="desktop-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html">Donate</a>
+    </div> 
+    
+
+<!-- Mobile Slide-in Menu -->
+<aside class="mobile-nav" id="mobileMenu" aria-hidden="true">
+  <div class="close-row">
+    <strong style="color:var(--brand)">Menu</strong>
+
+    <button id="closeBtn" class="hamburger close-btn" aria-label="Close menu">
+      <span class="bars"></span>
+    </button>
+  </div>
+
+
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="imges/OIP.webp" alt="Safe Haven SA Logo">
+      </a>
+      <h1>Safe Haven SA</h1>
+      <div class="nav-links">
+       <a href="index.html"  title="Safe Haven SA Home Page">Home</a>
+        <a href="about.html" title="Learn more about Safe Haven SA">About</a>
+        <a href="services.html" title="Explore our support services">Services</a>
+        <a href="enquiry.html" title="Submit an enquiry">Enquiry</a>
+        <a href="contact.html" title="Get in touch with us">Contact</a>
+        <a href="volunteer.html" title="Join as a volunteer">Volunteering</a>
+        <a href="donate.html" class="active" title="Support our cause by donating">Donate</a>
+      </div>
+    </nav>
+  </header>
+
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Support Our Work</h2>
+    <marquee><h3>Your voice can save a life — speak out against abuse.</h3></marquee>
+    <p>Your donation helps us provide shelter, counselling, and educational support to survivors of abuse.
+       Every contribution brings hope and restores dignity. Be part of the change — donate today!
+    </p>
+    <div class="donate-img">
+      <img src="imges/WhatsApp Image 2025-09-23 at 12.05.49 PM (1).jpeg" alt="Donation Image">
+    </div>
+  </section>
+
+  <!-- FORM SECTION -->
+  <section class="form-section">
+    <h2>Make a Donation</h2>
+    <form id="donationForm">
+      <label for="item">Donation Item</label>
+      <input type="text" id="item" placeholder="Enter item being donated" required>
+
+      <label for="amount">Donation Amount (ZAR)</label>
+      <input type="number" id="amount" placeholder="Enter amount in ZAR" required>
+
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <button type="submit">Donate Now</button>
+    </form>
+  </section>
+
+ <!-- GOOGLE MAP -->
+<section class="map-section">
+  <h2>Our Locations</h2>
+  <p>Find our Safe Haven SA shelters and community support centers below:</p>
+
+  <div class="map-container">
+    <!-- Johannesburg Shelter -->
+    <h3>Johannesburg Shelter</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3574.6929691616947!2d28.047305!3d-26.204103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950bf9150a98b3%3A0xb3a9bb54df011b8c!2sJohannesburg%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1697378454000!5m2!1sen!2sza"
+      width="100%"
+      height="250"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+    <!-- Cape Town Shelter -->
+    <h3>Cape Town Shelter</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.5162978126125!2d18.423300!3d-33.918861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc6764f3bde5df%3A0x8e2a6c83e1e569e!2sCape%20Town%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1697378521556!5m2!1sen!2sza"
+      width="100%"
+      height="250"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+ <!-- FOOTER -->
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Safe Haven SA — All Rights Reserved</div>
+  </footer>
+</body>
+</html>
